@@ -1,0 +1,427 @@
+/* General */
+body {
+  font-family: 'Arial', sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar .nav-item {
+ margin-left: 40px;
+  
+}
+
+.navbar .social-icons-1 a {
+  margin-right: 10px;
+  font-size: 1.1rem;
+
+
+}
+.nav-text{
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 6px;
+    color:white;
+}
+.navbar .nav-link ::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background-color: #dc3545;
+  transition: width 0.3s;
+}
+/* Hero Section */
+.hero {
+  min-height: 100vh;
+  background: #fff;
+  padding: 60px 0;
+}
+.hero h1 {
+  font-size: 2rem;
+  line-height: 1.4;
+}
+.hero .btn-primary {
+  background: #007bff;
+  border: none;
+  padding: 12px 25px;
+  font-weight: bold;
+  border-radius: 30px;
+}
+.hero-img {
+  max-width: 90%;
+}
+/* Products Slider */
+.products-slider {
+  background: linear-gradient(180deg, #f0f8ff 0%, #ffffff 100%);
+
+}
+.products-slider h2 {
+  color: #002B5B;
+}
+.slider-img {
+  width: 250px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+ .core-values {
+      background: linear-gradient(to bottom, #0a549e, #0595c5);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .core-values h2 {
+      font-size: 40px;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+  .core-values h2 {
+      font-size: 40px;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+    .core-values p {
+      font-size: 18px;
+      margin: 8px 0;
+    }
+
+    .stats h3 {
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    .stats p {
+      margin-top: 5px;
+      font-size: 16px;
+      font-weight: normal;
+    } 
+    /* //////////////////////////////////////// */
+      .latest-adv {
+      position: relative;
+      background: #1e90ff;
+      color: white;
+      padding: 80px 20px;
+      overflow: hidden;
+    }
+
+    .latest-adv h2 {
+      font-size: 36px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .latest-adv p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+   .video-container {
+      position: relative;
+      padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+      height: 0;
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+    }
+
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+  /* موجات */
+    /* .wave-top {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      line-height: 0;
+    }
+
+    .wave-bottom {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      line-height: 0;
+    }
+
+    .wave-top svg,
+    .wave-bottom svg {
+      display: block;
+      width: 100%;
+      height: 80px;
+    } */
+/* //////////////////////////////////////////////////////// */
+  .skilled-worker {
+      position: relative;
+       background: #1e90ff;
+      min-height: 100vh; /* يغطي الشاشة */
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding: 40px;
+      margin-top: 80px;
+      z-index: 1;
+    }
+
+    .skilled-box {
+        position: absolute;
+      background: rgb(66, 167, 201); 
+      color: white;
+      padding: 40px;
+      max-width: 500px;
+    height: 400px;
+      box-shadow: 0px 4px 20px rgba(0,0,0,0.3);
+      z-index: 2;
+      
+    }
+ .skilled-box h2 {
+      font-weight: bold;
+      font-size: 50px;
+ }
+
+    .skilled-box p {
+      margin: 15px 0;
+      font-size: 30px;
+      color: black;
+    }
+
+    .skilled-box .btn {
+      background: rgb(22, 113, 216);
+      color: white;
+      font-weight: bold;
+      border-radius: 5px;
+      padding: 10px 20px;
+      width: 150px;
+    }
+
+    .skilled-box .btn:hover {
+      background: #f1f1f1;
+    }
+/* ////////////////////////////////////// */
+ .cont{ 
+
+    margin: 150px 200px;
+}
+
+.btn-1{
+
+    margin-left: 100px;
+     border:3px solid rgb(31, 103, 236);
+     width: 400px;
+     height: 50px;
+     border-radius: 7px;
+}
+.header-foot{
+font-size: 30px;
+font-weight: bold;
+color: black;
+}
+.par-foot{
+  color: rgb(126, 125, 125);
+}
+.fa-solid {
+   margin-top: 5px;
+  margin-right: 5px;
+    font-size: 35px;
+}
+/* ///////////////////////////////////// */
+.contact{
+  margin-left: 100px;
+}
+/* //////////////////////////////////////////*/
+
+.social-icons {
+  display: flex;
+  gap: 15px; /* مسافة بين الأيقونات */
+  margin-left: 450px;
+  opacity: 0.4;
+}
+
+.social-icons a {
+  color: #002B5B; /* الأزرق الأساسي */
+  font-size: 22px;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  
+  transform: scale(1.2); /* يكبر شوية */
+}
+
+/* ///////////////////////////////////about////////////////////////////////////// */
+
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+    }
+    
+
+    /* Hero */
+    .about-hero {
+      background: linear-gradient(180deg, #e6f3ff, #fff);
+      padding: 80px 0;
+      text-align: center;
+    }
+    .about-hero h1 {
+      color: #002B5B;
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    .about-hero p {
+      color: #444;
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 15px auto 0;
+    }
+    .hero-img {
+  max-width: 90%;
+}
+
+    /* Mission Section */
+    /* .mission {
+      padding: 60px 0;
+    }
+    .mission h2 {
+      color: #002B5B;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .mission p {
+      color: #555;
+      line-height: 1.7;
+    } */
+
+    /* Values */
+    /* .values {
+      background: #e6f3ff;
+      padding: 60px 0;
+    }
+    .values h2 {
+      color: #002B5B;
+      margin-bottom: 40px;
+      font-weight: bold;
+    }
+    .value-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .value-card:hover {
+      transform: translateY(-10px);
+    }
+    .value-card i {
+      font-size: 40px;
+      color: orange;
+      margin-bottom: 15px;
+    }
+    .value-card h5 {
+      color: #002B5B;
+      margin-bottom: 10px;
+    } */
+
+
+/* //////////////////////////////////////////////////////// */
+
+
+    /* responsive */
+    @media (max-width: 768px) {
+      .numbers-section {
+        flex-direction: column;
+  }
+
+      .numbers-images {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+      }
+
+      .numbers-images .large {
+        grid-column: span 1;
+      }
+    }
+
+
+
+
+    /* Footer */
+    footer {
+      background: #002B5B;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+    footer .social-icons a {
+      color: #fff;
+      margin: 0 10px;
+      font-size: 20px;
+      transition: all 0.3s;
+    }
+    footer .social-icons a:hover {
+      color: orange;
+      transform: scale(1.2);
+    }
+/* ////////////////////////////contact////////////// */
+.contact-header {
+      background: #0d6efd no-repeat fixed; /* أزرق */
+      color: white;
+      padding: 40px 0;
+      text-align: center;
+      font-size: 40px;
+      font-weight: bold;
+      
+    }
+    .contact-section {
+      padding: 50px 20px;
+    }
+    .contact-info h3 {
+      font-weight: bold;
+
+    }
+    .form-control {
+      margin-bottom: 15px;
+    }
+    .captcha {
+      display: flex;
+      align-items: center;
+    }
+    .captcha img {
+      margin-right: 10px;
+      height: 40px;
+    }
+    .contact-img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-top: 15px;
+      height: 300px;
+      width: 500px;
+    }
+    /* ///////////////////////////////////////////////////////////////////////////// */
+.hiring-section {
+      padding: 80px 20px;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+    }
+    .btn-custom {
+      margin-right: 10px;
+    }
+    .hiring-img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
